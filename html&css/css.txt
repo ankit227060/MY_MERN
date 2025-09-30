@@ -1,0 +1,20 @@
+1.Inline css,Internal css and External css.
+2.Selectors(element or tag,.class,#id,:pseudo,>child,*universal)
+3.font,text,border
+4.background,color,gradient(combination of more than one color)
+5.Specificity and cascade
+6.Box model,display(block,inline-block,none,flex,grid)
+7.units(px,vw,vh,vmin,vmax,rem,em,%)
+8.list style and overflow(for scrollable bar)
+9.Position(relative,absolute,fixed,sticky)
+10.Media Queries(for responsive)
+-> breakpoints:- 
+mobile devices: 320-480px
+tablet : 481-768px
+small screen : 769-1024px
+large screens : 1025-1200px
+extra large screens : 1201px-up
+11.transition and transform(2D,3D)
+12.Animations
+13.Object-fit:cover;(to fit an image in box)
+14.Filters

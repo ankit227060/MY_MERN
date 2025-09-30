@@ -1,0 +1,56 @@
+1.What is react?
+React is a open source js library and it is used to build complex UI. It is a SPA(single page application). Component(function) based architecture. Written in JavaScript + JSX (JavaScript XML) which lets you write HTML-like syntax inside JavaScript.
+It was introduced in 2013(open-sourced at JSConf US) by Jordan Walke a developer in the facebook because of difficulty in maintaince, updation and heavy codebase which the js can't handle and which is directly impacting the performance. The data was changing in the data layer but not in the UI layer it was also one of the difficulties.
+React working:-
+(index.html->main.jsx->App.jsx->Babel->React element->React Dom->render).
+
+2.Why react is used?
+Fast Rendering (Virtual DOM):-Instead of updating the whole page, React updates only the parts that changed. 
+You describe what the UI should look like, and React handles behind the scenes.
+
+3.Component:-class based and function based(just a function which return react element or html like code.)
+4.Props:-props are the properties just like attributes in the html tags but props can be customized.
+
+5.Babel(compiler for js):-It asks for jsx format and convert it into a react element for you in the backend.
+
+6.Hooks:-Hooks are functions that let you use React features in functional components.(useState())
+
+7.Virtual dom:-lightweight representation(copy) of actual dom.
+8.reconciliation:-The changes that are reflected in the actual dom after the comparision of virtual doms(initial VD and updated VD).
+
+9.Form handling:-using useState() hook.
+
+10.useEffect() hook:- Handle the side effect(re-rendering) of the functional components.
+
+11.Routing:-means navigating between different pages or views in a single-page application (SPA) without reloading the whole page.
+step-1:-npm install react-router-dom
+step-2:-wrap your entire application inside BrowserRouter tag.
+step-3:-use Routes in inside BrowserRouter
+step-4:-use Route inside the Routes.
+12.UseNavigate() hook:-useNavigate lets you move the user to another route with code. Useful for redirects after login, form submission.
+
+13.Prop drilling:-when you need to pass data from a parent component to a deeply nested child component, but the intermediate components (in the middle) don’t actually need the data — they just pass it along.
+*How to Avoid Prop Drilling?
+->Context API(solution for prop drill):-You have to create useContext(),createContext() hook to share data globally without passing through each level.
+
+14.Class Component:-It is a JavaScript ES6 class that extends React.Component. It must have a render() method that returns JSX.
+*Key Features of Class Components:-
+->Extend React.Component (must).
+->Must define a render() method (to return JSX).
+->Can have state (stored data that affects rendering).
+->Receive props via this.props
+15.lifecycle methods in class component(like componentDidMount, componentDidUpdate, componentWillUnmount):-
+step-1:-constructor() call
+step-2:-render() call
+step-3:-ui render
+step-4:-componentDidMount(), componentDidUpdate(), componentWillUnmount().
+16.useParams() hook:- is a React Router hook that lets you read URL parameters from the current route.
+It’s useful when you want to pass dynamic values through the URL (like an id or username).
+
+17.Redux toolkit:- it is a state or storage management library. it contains useSelector(for re-render and read data from store) and useDispatch(for sending actions to update store) hooks.
+flow:- npm i react-redux @reduxjs/toolkit-> store-> slice(can be multiple)-> dispatch-> ui.
+
+18.HOC:- a higher-order component is a function that takes a component and returns a new component with extra features and it strats from with.(it is just for reading)
+
+19.useMemo() hook:- is a hook that lets you memoize(cache) the result of a calculation between re-renders.
+20.useCallback() hook:- is a hook lets you memoize(cache) a function and it returns the same function instance between renders.

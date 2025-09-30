@@ -1,0 +1,40 @@
+1.Javascript is a high level language(written in english not in 01) and interpreted language(executes code line by line).node is runtime environment for js
+2.It is single thread.
+3.Variables
+4.Keywords(var,let,const)
+5.Operators
+6.Datatypes:-
+Premetive:-number,string,boolean,null,undefined,Symbol,BigInt
+Non-Premetive:-Object,array,function
+7.Spread and rest operator
+8.Foreach,map,filter and reduce function(using arrow funcation also)
+9.Control flow:-if-else,switch case,loops(for,while,do-while)
+10.Scope:-global,block,function scope
+11.Call stack
+12.Hoisting,Callback,closure
+13.Coercion:-means type coversion
+implicit:- automatically converted
+explicit:- manually converted
+14.DOM(document object model):-tree like structure
+window->document->html->head,body.
+15.Event handler and listener
+16.Event propagation:- event capturing and event bubbling
+17.SetInterval and SetTimeout
+18.Eventloop after applying SetTimeout:-it monitor two components ie. call stack and task queue, it constantly check if the call stack is empty and if it empty the event loop takes the first task from the callback queue and pushes it onto the call stack for execution. Before entering the callback queue the task was waiting for a particular time in the web api before moving onto the callback queue.
+19.Callback function:-
+problem->1.inversion of control 2.callback hell
+20.Promise:-it is used to solve inversion of control and callback hell problems.
+Promise state:-pending(initial state),fulfilled and rejected(final states)
+Promise value:-if at pending state then value is undefined and if at final state means settled then value return value.
+Promise methods:-promise.all(),.allsettled(),.race(),.any()
+21.Async await:-async function returns a promise object and await is to wait untill the promise is resolved.
+22.Error handling:-handling error using catch() function and try/catch block.
+23.Fetch(api):-it returns a promise which we have to consume using await.
+24.Web storage api:-two types
+session storage:-it wanishes on closing the browser and does not wanish on refresh
+local storage:- it does not wanish on closing the browser and does not wanish on refresh
+25.Oops:-Object and class(this and new keyword)
+26.Prototype:-is a mechanism by which js object inhert property from one another(means it is a object which contain properties).
+Object prototype->(array,string,number prototype)
+27.call(),apply(),bind() functions
+28.Inheritance:-Extends and Super keyword

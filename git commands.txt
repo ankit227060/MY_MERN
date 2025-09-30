@@ -1,0 +1,46 @@
+Linux commands:-
+pwd-print working directory
+ls-list
+cd-change your current working directory to another directory
+mkdir-create/make new directory
+touch-to create new file
+rm-to remove
+rm -r - to remove recursive folders
+../-go back to previous folder
+cat to read file
+vi to edit file(i-edit,esc + :wqa!-to exit from file)
+
+Git commands:-(set-url)
+git config --global user.name "Saumya Bhardwaj"
+git config --global user.email "samisharma000@gmail.com"
+git config --list
+
+git basic:-
+git init
+ls -a
+cd .git/
+git status
+git add <file_name>
+git add . (to add all files at once)
+git rm -r --cached . (to untrack file)
+git commit -m "My first commit"
+git log(to check history)
+git reset --hard HEAD~1(to remove the top/head one in history)
+git reset --hard id(upper files of this id will be deleted )
+git reset --soft HEAD~1(file come on track)
+git reset --soft id(upper files of this id will move to track)
+
+git stash:-
+git add.
+git stash(to remove file temporarily)
+git stash pop(to make the file reappear)
+git stash apply(make file reappear but copy of file stays in the stash)
+git stash clear
+
+git branching:-
+git branch(to enter in main branch)
+git branch <branch_name>(create a new branch)
+git checkout/switch <branch_name>(to switch branch)
+git merge <branch_name>(to merge it with main branch)
+git switch -b <branch_name>(to create and switch to new branch)
+git branch -d <branch_name>(to delete a branch)
