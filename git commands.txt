@@ -11,8 +11,8 @@ cat to read file
 vi to edit file(i-edit,esc + :wqa!-to exit from file)
 
 Git commands:-(set-url)
-git config --global user.name "Saumya Bhardwaj"
-git config --global user.email "samisharma000@gmail.com"
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
 git config --list
 
 git basic:-
